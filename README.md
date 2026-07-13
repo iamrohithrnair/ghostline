@@ -1,11 +1,19 @@
 # ghostline
 
-A **hollow, no-fill** [Powerlevel10k](https://github.com/romkatv/powerlevel10k) theme.
+![ghostline prompt preview](assets/ghostline-preview.png)
 
-Instead of colored background blocks behind each segment, ghostline renders
-segments as **glowing colored text** with thin chevron separators — a clean,
-modern, minimalist look. The palette is fully adjustable; it ships with a
-Catppuccin Mocha-inspired accent set by default.
+**ghostline** is a minimalist [Powerlevel10k](https://github.com/romkatv/powerlevel10k)
+prompt theme for Zsh. Where most Powerlevel10k "rainbow" styles fill each prompt
+segment with a solid background color, ghostline **hollows them out**: there is
+no fill, and each segment's color lives only in its text and in the thin chevron
+separators between segments. The result is a clean, modern, glowing-on-dark
+prompt that keeps all the information density of a normal p10k prompt without the
+heavy colored blocks.
+
+ghostline is a **style**, not a fixed color scheme. It ships with a soft
+Catppuccin-inspired accent set by default, but the entire palette lives in a
+single block at the bottom of the config — so you can retheme it in seconds
+without touching anything else.
 
 ## Features
 
